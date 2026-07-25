@@ -30,3 +30,9 @@ desktop.ini
 
 # --- Outros ---
 .history/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
